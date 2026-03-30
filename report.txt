@@ -1,0 +1,43 @@
+Отчёт по детекции событий
+Видео: video1.mp4
+ROI (x,y,w,h): (1395, 147, 434, 151)
+Всего событий: 35
+Всего occupancy-сессий: 18
+Среднее время между уходом и следующим подходом: 34.26 сек
+
+Подробные события:
+41.45 occupancy_start
+43.40 occupancy_end
+46.90 occupancy_start
+49.05 occupancy_end
+57.45 occupancy_start
+58.00 occupancy_end
+70.45 occupancy_start
+71.75 occupancy_end
+77.65 occupancy_start
+79.05 occupancy_end
+89.70 occupancy_start
+90.80 occupancy_end
+127.05 occupancy_start
+128.10 occupancy_end
+135.60 occupancy_start
+136.70 occupancy_end
+263.95 occupancy_start
+265.25 occupancy_end
+364.45 occupancy_start
+365.45 occupancy_end
+410.55 occupancy_start
+411.05 occupancy_end
+457.35 occupancy_start
+458.30 occupancy_end
+483.00 occupancy_start
+484.60 occupancy_end
+492.45 occupancy_start
+493.30 occupancy_end
+497.10 occupancy_start
+497.85 occupancy_end
+515.40 occupancy_start
+523.80 occupancy_end
+648.40 occupancy_start
+650.20 occupancy_end
+651.70 occupancy_start
